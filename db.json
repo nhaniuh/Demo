@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "userId": "usr_001",
+      "fullName": "Nguyen Van A",
+      "email": "nguyenvana@example.com",
+      "phoneNumber": "+84901234567",
+      "dateOfBirth": "1995-05-15",
+      "gender": "Male",
+      "address": "Vietnam",
+      "createdAt": "2025-01-10T08:30:00Z",
+      "isActive": true
+    },
+    {
+      "userId": "usr_002",
+      "fullName": "Tran Thi B",
+      "email": "tranthib@example.com",
+      "phoneNumber": "+84912345678",
+      "dateOfBirth": "1998-11-22",
+      "gender": "Female",
+      "address": "Vietnam",
+      "createdAt": "2025-02-14T14:15:00Z",
+      "isActive": true
+    },
+    {
+      "userId": "usr_003",
+      "fullName": "Le Hoang C",
+      "email": "lehoangc@example.com",
+      "phoneNumber": "+84988888888",
+      "dateOfBirth": "1990-02-02",
+      "gender": "Male",
+      "address": "Vietnam",
+      "createdAt": "2026-03-01T09:00:00Z",
+      "isActive": false
+    }
+  ],
+  "accounts": [
+    {
+      "accountId": "acc_101",
+      "userId": "usr_001",
+      "username": "vanaanugyen",
+      "passwordHash": "$2b$12$eImiTxAk4vmM854GP5b7uui9m.924g.1Nq.e.8P1B.V",
+      "role": "User",
+      "lastLogin": "2026-07-06T18:25:00Z",
+      "twoFactorEnabled": false
+    },
+    {
+      "accountId": "acc_102",
+      "userId": "usr_002",
+      "username": "btran_admin",
+      "passwordHash": "$2b$12$K1v8A9Pz5W3qQ8yZ6xM7u.oL3kF2jG8mN1pQ9rS",
+      "role": "Admin",
+      "lastLogin": "2026-07-07T05:10:00Z",
+      "twoFactorEnabled": true
+    },
+    {
+      "accountId": "acc_103",
+      "userId": "usr_003",
+      "username": "cle_hoang",
+      "passwordHash": "$2b$12$X7z2m9Q1w8v4P5o6R3t2u.yE4rW1qT9pM0oB5vC",
+      "role": "User",
+      "lastLogin": "2026-05-20T11:40:00Z",
+      "twoFactorEnabled": false
+    }
+  ]
+}
